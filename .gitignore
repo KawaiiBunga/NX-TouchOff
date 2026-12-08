@@ -1,0 +1,5 @@
+# build output (recreated by build.sh)
+build/
+sd/
+
+diag/
