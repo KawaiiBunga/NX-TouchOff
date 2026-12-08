@@ -19,7 +19,7 @@ Why two? Ultrahand stops a sysmodule by killing it. A killed process can't undo 
 
 ## Install and use
 
-1. Build it (see below).
+1. Build it (see below) or [download the latest release](https://github.com/KawaiiBunga/NX-TouchOff/releases).
 2. Copy what's inside `sd/` to the root of your SD card, merging with the `atmosphere` folder already there.
 3. Reboot once.
 4. Open Ultrahand and switch **Touch Screen Off** on. Touch stops right away. Switch it off and touch comes back.
