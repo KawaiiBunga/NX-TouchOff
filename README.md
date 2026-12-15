@@ -39,3 +39,9 @@ bash build.sh
 The output goes to `sd/`. The script looks for devkitPro at `E:/tools/devkitPro`. If yours is somewhere else, set `DEVKITPRO` first, for example `DEVKITPRO=/opt/devkitpro bash build.sh`.
 
 If you edit `core.json` or `toggle.json`, keep `min_kernel_version` and at least one entry in `service_access` in both. Atmosphère won't start a sysmodule missing either one, and it fails without showing any error.
+
+## Support My Work
+
+If you find my projects useful, consider supporting me on Ko-fi! Your support helps me continue creating and maintaining cool and useful things.
+
+[![Support me on Ko-fi](https://cdn.prod.website-files.com/5c14e387dab576fe667689cf/670f5a02fcf48af59c591185_support_me_on_kofi_dark.avif)](https://ko-fi.com/kawaiibunga)
